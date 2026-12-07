@@ -1,14 +1,31 @@
+
 <div align="center">
 
 <img src="./assets/header.svg" alt="Sandip Ghadge - AI & Data Science" width="100%"/>
 
 <br/>
 
-<a href="https://github.com/Sandipghadge123"><img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/sandip-ghadge-105baa28a"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://www.instagram.com/sandip_ghadge.patil/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://www.threads.com/@sandip_ghadge.patil"><img src="https://img.shields.io/badge/THREADS-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads"/></a>
-<a href="mailto:sandipghadge788@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<!-- PROFESSIONAL SOCIAL MEDIA BUTTONS -->
+
+<a href="https://github.com/Sandipghadge123">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="38" alt="GitHub"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/sandip-ghadge-105baa28a">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="38" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://www.instagram.com/sandip_ghadge.patil/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="38" alt="Instagram"/>
+</a>
+&nbsp;
+<a href="https://www.threads.com/@sandip_ghadge.patil">
+  <img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" height="38" alt="Threads"/>
+</a>
+&nbsp;
+<a href="mailto:sandipghadge788@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="38" alt="Email"/>
+</a>
 
 <br/><br/>
 
@@ -19,15 +36,15 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<br/>
+
+<img src="./assets/divider.svg" width="100%" alt="Divider"/>
 
 <img src="./assets/h-about.svg" alt="About Me" width="100%"/>
 
 <div align="center">
-<img src="./assets/identity.svg" alt="Identity card" width="100%"/>
-</div>
 
-<div align="center">
+<img src="./assets/identity.svg" alt="Identity Card" width="100%"/>
 
 **currently learning** → Machine Learning, Deep Learning and Generative AI, from raw data to a model people can use.
 
@@ -35,7 +52,7 @@
 
 <br/>
 
-<img src="./assets/system.svg" alt="System overview" width="100%"/>
+<img src="./assets/system.svg" alt="System Overview" width="100%"/>
 
 <br/>
 
@@ -44,7 +61,7 @@
 - 🤝 Open to **internships, collaborations and open-source**
 - 💬 Ask me about **Python, data analysis and ML models**
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divider.svg" width="100%" alt="Divider"/>
 
 <img src="./assets/h-stack.svg" alt="Tech Stack" width="100%"/>
 
@@ -104,35 +121,49 @@ flowchart LR
 
 <sub>🟦 done · 🟪 learning now · ⬜ up next</sub>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<br/>
+
+<img src="./assets/divider.svg" width="100%" alt="Divider"/>
 
 <img src="./assets/h-projects.svg" alt="Featured Projects" width="100%"/>
 
 <br/>
 
+<div align="center">
+
 <a href="https://github.com/Sandipghadge123/Machine-Learning">
 <img src="./assets/project-ml.svg" alt="Machine Learning Projects" width="100%"/>
 </a>
 
-<!-- NEW PROJECT? Copy assets/project-ml.svg, change the text, and add another <a><img/></a> block here. -->
+<br/>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<a href="https://github.com/Sandipghadge123/Machine-Learning">
+<img src="https://img.shields.io/badge/Explore_Machine_Learning_Projects-View_Repository-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="Explore ML Projects"/>
+</a>
+
+</div>
+
+<br/>
+
+<img src="./assets/divider.svg" width="100%" alt="Divider"/>
 
 <img src="./assets/h-activity.svg" alt="GitHub Activity" width="100%"/>
 
 <div align="center">
 
-<img src="./github-metrics.svg" alt="GitHub metrics" width="100%"/>
+### 📊 GitHub Metrics
+
+<img src="./github-metrics.svg" alt="GitHub Metrics" width="100%"/>
 
 <br/>
 
-### 🐍 GitHub Contribution Snake
+### 🐍 GitHub Contribution Snake Animation
 
-<img
-src="https://raw.githubusercontent.com/Sandipghadge123/Sandipghadge123/output/github-snake-dark.svg"
-alt="Sandip Ghadge GitHub Contribution Snake"
-width="100%"
-/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sandipghadge123/Sandipghadge123/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sandipghadge123/Sandipghadge123/output/github-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/Sandipghadge123/Sandipghadge123/output/github-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%"/>
+</picture>
 
 <br/>
 
@@ -155,6 +186,8 @@ width="100%"
 
 </details>
 
+<br/>
+
 <details>
 <summary><b>🎲 Fun Facts (click to expand)</b></summary>
 
@@ -170,25 +203,56 @@ width="100%"
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<br/>
+
+<img src="./assets/divider.svg" width="100%" alt="Divider"/>
 
 <img src="./assets/h-connect.svg" alt="Let's Connect" width="100%"/>
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/sandip-ghadge-105baa28a"><img src="./assets/c-linkedin.svg" width="460" alt="LinkedIn"/></a><br/>
-<a href="mailto:sandipghadge788@gmail.com"><img src="./assets/c-email.svg" width="460" alt="Email"/></a><br/>
-<a href="https://github.com/Sandipghadge123"><img src="./assets/c-github.svg" width="460" alt="GitHub"/></a><br/>
-<a href="https://www.instagram.com/sandip_ghadge.patil/"><img src="./assets/c-instagram.svg" width="460" alt="Instagram"/></a><br/>
-<a href="https://www.threads.com/@sandip_ghadge.patil"><img src="./assets/c-threads.svg" width="460" alt="Threads"/></a>
+### 🤝 Let's Build Something Amazing Together!
+
+Got an idea, a project, or just want to talk AI? I'd love to hear from you.
 
 <br/>
 
-💬 **Ask me about:** Python, data analysis and ML models<br/>
-⚡ **Fun fact:** I learn by building, one dataset at a time
+<a href="https://www.linkedin.com/in/sandip-ghadge-105baa28a">
+<img src="./assets/c-linkedin.svg" width="460" alt="LinkedIn"/>
+</a>
+
+<br/>
+
+<a href="mailto:sandipghadge788@gmail.com">
+<img src="./assets/c-email.svg" width="460" alt="Email"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/Sandipghadge123">
+<img src="./assets/c-github.svg" width="460" alt="GitHub"/>
+</a>
+
+<br/>
+
+<a href="https://www.instagram.com/sandip_ghadge.patil/">
+<img src="./assets/c-instagram.svg" width="460" alt="Instagram"/>
+</a>
+
+<br/>
+
+<a href="https://www.threads.com/@sandip_ghadge.patil">
+<img src="./assets/c-threads.svg" width="460" alt="Threads"/>
+</a>
+
+<br/>
+
+💬 **Ask me about:** Python, data analysis and ML models
+
+⚡ **Fun fact:** I learn by building, one dataset at a time.
 
 </div>
 
 <br/>
 
-<img src="./assets/footer.svg" alt="footer" width="100%"/>
+<img src="./assets/footer.svg" alt="Footer" width="100%"/>
