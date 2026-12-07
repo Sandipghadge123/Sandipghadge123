@@ -1,148 +1,187 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:163B70,100:00A6C8&height=220&section=header&text=SANDIP%20GHADGE&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Data%20Science%20%7C%20Python%20%7C%20Machine%20Learning%20%7C%20Generative%20AI&descAlignY=58&descSize=16" alt="Sandip Ghadge header" />
+<img src="./assets/header.svg" alt="Sandip Ghadge - AI & Data Science" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=27C5F5&center=true&vCenter=true&width=750&lines=Building+AI+Solutions;One+Innovation+at+a+Time;Exploring+ML+%7C+Deep+Learning+%7C+GenAI;Turning+Ideas+into+Working+Projects" alt="Animated introduction" />
+<br/>
 
-### 👋 Hi, I'm Sandip!
+<a href="https://github.com/USERNAME"><img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/LINKEDIN_ID"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/INSTAGRAM_ID"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://www.threads.net/@THREADS_ID"><img src="https://img.shields.io/badge/THREADS-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads"/></a>
+<a href="mailto:EMAIL"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-**B.Tech in Artificial Intelligence & Data Science**  
-Vishwakarma Institute of Information Technology (VIIT), Pune
+<br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sandipghadge123)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandip-ghadge-105baa28a)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sandip_ghadge.patil/)
-[![Threads](https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.com/@sandip_ghadge.patil)
+<img src="https://img.shields.io/badge/Open_to-Internships_%26_Collaboration-22c55e?style=flat-square&logo=handshake&logoColor=white" alt="Open to work"/>
+<img src="https://img.shields.io/badge/Location-Pune,_India-8b5cf6?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
+<img src="https://komarev.com/ghpvc/?username=USERNAME&label=Profile+Views&color=06b6d4&style=flat-square" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/USERNAME?style=flat-square&logo=github&color=ec4899" alt="Followers"/>
 
 </div>
 
----
+<br/>
 
-## 🚀 About Me
+<img src="./assets/h-about.svg" alt="About Me" width="100%"/>
 
-I'm an Artificial Intelligence & Data Science engineering student interested in **building practical, real-world AI systems**. I work with Python, data analysis, machine learning, deep learning, generative AI, and full-stack development.
+<table>
+<tr>
+<td width="62%" valign="top">
 
-- 🔭 **Currently building:** DataForge AI, a data analysis and preprocessing platform
-- 🧠 **Exploring:** LLMs, RAG, LangChain, LangGraph and agentic workflows
-- 🎓 **Academic project:** Automatic Detection and Grading of Diabetic Retinopathy Using Deep Learning
-- 💼 **Interested in:** AI Engineering, Data Science, Data Engineering and Software Development
-- 📍 **Based in:** Pune, India
-- ✨ **Motto:** *Building AI Solutions — One Innovation at a Time*
+### 👋 Hi, I'm Sandip
+I'm an **AI & Data Science** student who loves turning raw data into something useful. I learn by building: small projects, real datasets, and honest write-ups of what worked and what didn't.
 
----
+- 🎓 **B.Tech** in Artificial Intelligence & Data Science, **VIIT Pune**
+- 🔭 Exploring **Machine Learning, Data Science and AI applications**
+- 🤝 Open to **internships, collaborations and open-source**
+- 💬 Ask me about **Python, data analysis and ML models**
 
-## 🛠️ Tech Stack
+</td>
+<td width="38%" valign="top">
+
+### ⚡ Quick Facts
+| | |
+|---|---|
+| 🎓 **Degree** | B.Tech AI & DS |
+| 🏫 **College** | VIIT, Pune |
+| 💻 **Focus** | ML · Data · AI |
+| 🌱 **Status** | Learning & building |
+| 📍 **Base** | Pune, India |
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="./assets/h-stack.svg" alt="Tech Stack" width="100%"/>
 
 <div align="center">
 
-### Languages & Databases
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+**Languages**<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 
-### Data Science & Machine Learning
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+**AI / Data Science**<br/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=plotly&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 
-### GenAI & Backend
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-0E7490?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-0284C7?style=for-the-badge)
-
-### Developer Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+**Tools**<br/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
 
 </div>
 
----
+<br/>
 
-## 🧩 Projects & Practical Work
+### 🧭 My Learning Path
 
-> **Project status matters:** Public repository links are included where known. Projects without verified public links are clearly marked rather than presented as completed deployments.
+```mermaid
+flowchart LR
+    A([🐍 Python]):::done --> B([📊 Data Analysis]):::done
+    B --> C([🤖 Machine Learning]):::now
+    C --> D([🧠 Deep Learning]):::next
+    D --> E([✨ Generative AI]):::next
+    classDef done fill:#0e7490,stroke:#67e8f9,color:#fff,stroke-width:2px;
+    classDef now fill:#6d28d9,stroke:#c4b5fd,color:#fff,stroke-width:3px;
+    classDef next fill:#1e293b,stroke:#64748b,color:#cbd5e1,stroke-dasharray: 5 5;
+```
 
-### 🌟 Flagship Projects
+<sub>🟦 done · 🟪 learning now · ⬜ up next (edit this to match your real progress)</sub>
 
-| Project | Focus | Status | Repository |
-|---|---|---|---|
-| **DataForge AI** | Data upload, preprocessing, analysis and API-driven workflows | 🚧 In development | Link to be added |
-| **Diabetic Retinopathy Detection & Grading** | Deep learning for retinal image analysis | 🎓 Academic project | Link to be added |
-| **Bias Audit Toolkit** | Dataset representation and fairness assessment | 💡 Academic project concept | Link to be added |
+<br/>
 
-### 📊 Machine Learning & Statistics
+<img src="./assets/h-projects.svg" alt="Featured Projects" width="100%"/>
 
-| Repository | What's inside | Explore |
-|---|---|---|
-| **Machine Learning** | Regression, classification and model evaluation notebooks | [View repository](https://github.com/Sandipghadge123/Machine-Learning) |
-| **Statistics Using Python** | ANOVA, Chi-Square, T-Tests, Z-Test and outlier detection | [View repository](https://github.com/Sandipghadge123/Statistics) |
+<table>
+<tr>
+<td width="33%" valign="top">
 
-### 💻 Full-Stack & AI Application Concepts
+#### 🧠 Project One
+One line about what problem it solves.<br/><br/>
+`Python` `Pandas` `scikit-learn`<br/><br/>
+[**View repo →**](https://github.com/USERNAME/REPO_1)
 
-These are project ideas and planned builds; they are **not listed as finished applications**.
+</td>
+<td width="33%" valign="top">
 
-| Project | Proposed focus | Status |
-|---|---|---|
-| **ClassSync** | Smart classroom management with role-based dashboards and real-time updates | 🗺️ Planned / to be built |
-| **EduPilot AI** | Personalized learning with LLM and RAG capabilities | 🗺️ Planned / to be built |
-| **LiveLearn** | Real-time interactive learning platform | 🗺️ Planned / to be built |
+#### 📊 Project Two
+One line about what problem it solves.<br/><br/>
+`Python` `Streamlit` `Plotly`<br/><br/>
+[**View repo →**](https://github.com/USERNAME/REPO_2)
 
-### 💡 Additional Project Ideas
+</td>
+<td width="33%" valign="top">
 
-Hate Speech Detection · Sign Language Translation · Resume Screening · Medical Report Summarization · Deepfake Audio Detection · Crop Disease Detection · Driver Drowsiness Alert · Fake News Detection · Healthcare Data Management using Blockchain
+#### 🚀 Project Three
+One line about what problem it solves.<br/><br/>
+`Python` `TensorFlow`<br/><br/>
+[**View repo →**](https://github.com/USERNAME/REPO_3)
 
-*These are areas of interest and project ideas, not claims of completed implementations.*
+</td>
+</tr>
+</table>
 
----
+<br/>
 
-## 📈 GitHub Activity
+<img src="./assets/h-activity.svg" alt="GitHub Activity" width="100%"/>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sandipghadge123&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+<img src="./github-metrics.svg" alt="GitHub metrics" width="100%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandipghadge123&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sandipghadge123&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub contribution activity" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake-dark.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake.svg" width="100%"/>
+</picture>
+
+<sub>Stats are generated automatically by GitHub Actions. Language charts reflect repository contents, not skill level.</sub>
 
 </div>
 
-> Stats are generated by third-party services and may occasionally be unavailable. Language charts reflect GitHub repository contents, not an assessment of proficiency.
+<br/>
 
----
+<details>
+<summary><b>🎯 Currently working on (click to expand)</b></summary>
+<br/>
 
-## 🎯 What I'm Working Toward
+- 🔨 Building a new ML project (add the name here)
+- 📚 Learning: deeper ML concepts and model evaluation
+- 🎯 Goal: land an AI/Data internship and contribute to open source
 
-- [x] Publish machine learning and statistics practice repositories
-- [ ] Expand DataForge AI into a polished, tested application
-- [ ] Add reproducible documentation and demos to key projects
-- [ ] Publish verified source code for additional academic projects
-- [ ] Build and ship more end-to-end AI applications
+</details>
 
----
+<details>
+<summary><b>🎲 Fun facts (click to expand)</b></summary>
+<br/>
 
-## 🤝 Connect With Me
+- ☕ Add something personal here
+- 🎮 Add a hobby here
+
+</details>
+
+<br/>
+
+<img src="./assets/h-connect.svg" alt="Let's Connect" width="100%"/>
 
 <div align="center">
 
-**Open to discussing AI, data science, software engineering and collaborative learning.**
+Got an idea, a project, or just want to talk AI? I'd love to hear from you.<br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandip-ghadge-105baa28a)
-[![GitHub](https://img.shields.io/badge/Explore_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sandipghadge123)
-
-### ✨ Building AI Solutions — One Innovation at a Time
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:163B70,100:00A6C8&height=110&section=footer" width="100%" alt="Footer wave" />
+<a href="https://www.linkedin.com/in/LINKEDIN_ID"><img src="https://img.shields.io/badge/Message_me_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:EMAIL"><img src="https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
+
+<img src="./assets/footer.svg" alt="footer" width="100%"/>
