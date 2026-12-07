@@ -5,11 +5,27 @@
 
 <br/>
 
-<a href="https://github.com/Sandipghadge123"><img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/sandip-ghadge-105baa28a"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://www.instagram.com/sandip_ghadge.patil/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://www.threads.com/@sandip_ghadge.patil"><img src="https://img.shields.io/badge/THREADS-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads"/></a>
-<a href="mailto:sandipghadge788@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<!-- PROFESSIONAL SOCIAL MEDIA BUTTONS -->
+
+<a href="https://github.com/Sandipghadge123">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="38" alt="GitHub"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/sandip-ghadge-105baa28a">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="38" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://www.instagram.com/sandip_ghadge.patil/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="38" alt="Instagram"/>
+</a>
+&nbsp;
+<a href="https://www.threads.com/@sandip_ghadge.patil">
+  <img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" height="38" alt="Threads"/>
+</a>
+&nbsp;
+<a href="mailto:sandipghadge788@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="38" alt="Email"/>
+</a>
 
 <br/><br/>
 
@@ -30,7 +46,7 @@
 
 <img src="./assets/identity.svg" alt="Identity Card" width="100%"/>
 
-**Currently Learning:** Machine Learning, Deep Learning and Generative AI — transforming raw data into intelligent applications.
+**currently learning** → Machine Learning, Deep Learning and Generative AI, from raw data to a model people can use.
 
 </div>
 
@@ -40,12 +56,10 @@
 
 <br/>
 
-- 🎓 **Education:** B.Tech in Artificial Intelligence & Data Science, VIIT Pune
-- 🔭 **Exploring:** Machine Learning, Data Science and AI Applications
-- 🤝 **Open to:** Internships, Collaborations and Open Source
-- 💬 **Ask me about:** Python, Data Analysis and ML Models
-
-<br/>
+- 🎓 **B.Tech** in Artificial Intelligence & Data Science, **VIIT Pune**
+- 🔭 Exploring **Machine Learning, Data Science and AI applications**
+- 🤝 Open to **internships, collaborations and open-source**
+- 💬 Ask me about **Python, data analysis and ML models**
 
 <img src="./assets/divider.svg" width="100%" alt="Divider"/>
 
@@ -53,7 +67,9 @@
 
 <div align="center">
 
-### 💻 Programming Languages
+**Languages**
+
+<br/>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
@@ -61,21 +77,25 @@
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 
-<br/>
+<br/><br/>
 
-### 🤖 AI & Data Science
+**AI / Data Science**
+
+<br/>
 
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=plotly&logoColor=white"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 
-<br/>
+<br/><br/>
 
-### 🛠️ Development Tools
+**Tools**
+
+<br/>
 
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -94,13 +114,12 @@ flowchart LR
     B --> C([🤖 Machine Learning]):::now
     C --> D([🧠 Deep Learning]):::next
     D --> E([✨ Generative AI]):::next
-
     classDef done fill:#0e7490,stroke:#67e8f9,color:#fff,stroke-width:2px;
     classDef now fill:#6d28d9,stroke:#c4b5fd,color:#fff,stroke-width:3px;
-    classDef next fill:#1e293b,stroke:#64748b,color:#cbd5e1,stroke-dasharray:5 5;
+    classDef next fill:#1e293b,stroke:#64748b,color:#cbd5e1,stroke-dasharray: 5 5;
 ```
 
-<sub>🟦 Completed · 🟪 Currently Learning · ⬜ Up Next</sub>
+<sub>🟦 done · 🟪 learning now · ⬜ up next</sub>
 
 <br/>
 
@@ -148,29 +167,29 @@ flowchart LR
 
 <br/>
 
-<sub>GitHub Metrics and Contribution Snake are generated automatically using GitHub Actions.</sub>
+<sub>Stats are generated automatically by GitHub Actions. Language charts reflect repository contents, not skill level.</sub>
 
 </div>
 
 <br/>
 
 <details>
-<summary><b>🎯 Currently Working On — Click to Expand</b></summary>
+<summary><b>🎯 Currently working on (click to expand)</b></summary>
 
 <br/>
 
 - 🔨 Building hands-on Machine Learning and AI projects.
-- 📚 Exploring Deep Learning, Generative AI and Model Evaluation.
-- 💻 Improving Python, Data Analytics and Software Development skills.
+- 📚 Exploring Deep Learning, Generative AI and model evaluation.
+- 💻 Improving Python, Data Analytics and software development skills.
 - 🎯 Preparing for AI Engineering and Data Science internship opportunities.
-- 🤝 Interested in Open Source contributions and collaboration.
+- 🤝 Interested in open-source contributions and collaboration.
 
 </details>
 
 <br/>
 
 <details>
-<summary><b>🎲 Fun Facts — Click to Expand</b></summary>
+<summary><b>🎲 Fun Facts (click to expand)</b></summary>
 
 <br/>
 
@@ -228,9 +247,9 @@ Got an idea, a project, or just want to talk AI? I'd love to hear from you.
 
 <br/>
 
-💬 **Ask me about:** Python, Data Analysis and Machine Learning
+💬 **Ask me about:** Python, data analysis and ML models
 
-⚡ **Fun Fact:** I learn by building, one dataset at a time.
+⚡ **Fun fact:** I learn by building, one dataset at a time.
 
 </div>
 
