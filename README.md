@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="./assets/header.svg" alt="Sandip Ghadge - AI & Data Science" width="100%"/>
@@ -20,41 +19,32 @@
 
 </div>
 
-<br/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <img src="./assets/h-about.svg" alt="About Me" width="100%"/>
 
-<table>
-<tr>
-<td width="62%" valign="top">
+<div align="center">
+<img src="./assets/identity.svg" alt="Identity card" width="100%"/>
+</div>
 
-### 👋 Hi, I'm Sandip
+<div align="center">
 
-I'm an **AI & Data Science** student who loves turning raw data into something useful. I learn by building: small projects, real datasets, and honest write-ups of what worked and what didn't.
+**currently learning** → Machine Learning, Deep Learning and Generative AI, from raw data to a model people can use.
+
+</div>
+
+<br/>
+
+<img src="./assets/system.svg" alt="System overview" width="100%"/>
+
+<br/>
 
 - 🎓 **B.Tech** in Artificial Intelligence & Data Science, **VIIT Pune**
 - 🔭 Exploring **Machine Learning, Data Science and AI applications**
 - 🤝 Open to **internships, collaborations and open-source**
 - 💬 Ask me about **Python, data analysis and ML models**
 
-</td>
-<td width="38%" valign="top">
-
-### ⚡ Quick Facts
-
-| | |
-|---|---|
-| 🎓 **Degree** | B.Tech AI & DS |
-| 🏫 **College** | VIIT, Pune |
-| 💻 **Focus** | ML · Data · AI |
-| 🌱 **Status** | Learning & building |
-| 📍 **Base** | Pune, India |
-
-</td>
-</tr>
-</table>
-
-<br/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <img src="./assets/h-stack.svg" alt="Tech Stack" width="100%"/>
 
@@ -114,31 +104,19 @@ flowchart LR
 
 <sub>🟦 done · 🟪 learning now · ⬜ up next</sub>
 
-<br/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <img src="./assets/h-projects.svg" alt="Featured Projects" width="100%"/>
-
-<table>
-<tr>
-<td width="100%" valign="top">
-
-### 🧠 Machine Learning Projects
-
-A collection of hands-on Machine Learning projects involving real-world datasets, data preprocessing, regression, classification, model training and evaluation.
-
-**Technologies:** `Python` `Pandas` `NumPy` `Scikit-learn` `Jupyter Notebook`
 
 <br/>
 
 <a href="https://github.com/Sandipghadge123/Machine-Learning">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-GitHub_Repository-238636?style=for-the-badge&logo=github&logoColor=white" alt="View Machine Learning Repository"/>
+<img src="./assets/project-ml.svg" alt="Machine Learning Projects" width="100%"/>
 </a>
 
-</td>
-</tr>
-</table>
+<!-- NEW PROJECT? Copy assets/project-ml.svg, change the text, and add another <a><img/></a> block here. -->
 
-<br/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <img src="./assets/h-activity.svg" alt="GitHub Activity" width="100%"/>
 
@@ -148,7 +126,7 @@ A collection of hands-on Machine Learning projects involving real-world datasets
 
 <br/>
 
-### 🐍 GitHub Contribution Snake Animation
+### 🐍 GitHub Contribution Snake
 
 <img
 src="https://raw.githubusercontent.com/Sandipghadge123/Sandipghadge123/output/github-snake-dark.svg"
@@ -177,8 +155,6 @@ width="100%"
 
 </details>
 
-<br/>
-
 <details>
 <summary><b>🎲 Fun Facts (click to expand)</b></summary>
 
@@ -194,18 +170,22 @@ width="100%"
 
 </details>
 
-<br/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <img src="./assets/h-connect.svg" alt="Let's Connect" width="100%"/>
 
 <div align="center">
 
-Got an idea, a project, or just want to talk AI? I'd love to hear from you.
+<a href="https://www.linkedin.com/in/sandip-ghadge-105baa28a"><img src="./assets/c-linkedin.svg" width="460" alt="LinkedIn"/></a><br/>
+<a href="mailto:sandipghadge788@gmail.com"><img src="./assets/c-email.svg" width="460" alt="Email"/></a><br/>
+<a href="https://github.com/Sandipghadge123"><img src="./assets/c-github.svg" width="460" alt="GitHub"/></a><br/>
+<a href="https://www.instagram.com/sandip_ghadge.patil/"><img src="./assets/c-instagram.svg" width="460" alt="Instagram"/></a><br/>
+<a href="https://www.threads.com/@sandip_ghadge.patil"><img src="./assets/c-threads.svg" width="460" alt="Threads"/></a>
 
-<br/><br/>
+<br/>
 
-<a href="https://www.linkedin.com/in/sandip-ghadge-105baa28a"><img src="https://img.shields.io/badge/Message_me_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:sandipghadge788@gmail.com"><img src="https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+💬 **Ask me about:** Python, data analysis and ML models<br/>
+⚡ **Fun fact:** I learn by building, one dataset at a time
 
 </div>
 
