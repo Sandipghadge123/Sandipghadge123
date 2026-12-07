@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 130" width="100%"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
-<style>.w1{animation:m 9s linear infinite}.w2{animation:m 14s linear infinite reverse}@keyframes m{to{transform:translateX(-500px)}}</style>
-<g class="w2" opacity=".35"><path fill="url(#g)" d="M0 60 Q125 20 250 60 T500 60 T750 60 T1000 60 T1250 60 T1500 60 V130 H0Z"/></g>
-<g class="w1" opacity=".7"><path fill="url(#g)" d="M0 75 Q125 45 250 75 T500 75 T750 75 T1000 75 T1250 75 T1500 75 V130 H0Z"/></g>
-<text x="500" y="116" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="14" fill="#fff" fill-opacity=".9">Thanks for visiting &#10024;  Keep building, keep learning</text></svg>
