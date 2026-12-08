@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="title desc">
+<title id="title">Machine Learning projects</title>
+<desc id="desc">An animated isometric data chart for Sandip's hands-on machine learning projects.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#050a16"/>
+    <stop offset=".55" stop-color="#0a1f45"/>
+    <stop offset="1" stop-color="#06121f"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#3b82f6"/>
+    <stop offset=".55" stop-color="#2dd4bf"/>
+    <stop offset="1" stop-color="#fbbf24"/>
+  </linearGradient>
+  <linearGradient id="barTop" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#67e8f9"/>
+    <stop offset="1" stop-color="#2dd4bf"/>
+  </linearGradient>
+  <linearGradient id="barSide" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#0e7490"/>
+    <stop offset="1" stop-color="#164e63"/>
+  </linearGradient>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="4" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="1" y="1" width="998" height="258" rx="18" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<path d="M0 217 490 217 620 260H0z" fill="#38bdf8" opacity=".035"/>
+<g font-family="Consolas, 'Courier New', monospace">
+  <text x="42" y="47" font-size="12" font-weight="700" letter-spacing="3" fill="#fbbf24">FEATURED BUILD · 01</text>
+  <text x="42" y="96" font-size="34" font-weight="800" fill="#f8fafc">Machine-Learning</text>
+  <path d="M43 111h92" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round"/>
+  <text x="42" y="143" font-size="14" fill="#cbd5e1">Hands-on ML projects on real-world datasets:</text>
+  <text x="42" y="166" font-size="14" fill="#94a3b8">preprocessing · regression · classification · evaluation</text>
+  <g font-size="11">
+    <rect x="42" y="188" width="76" height="25" rx="12" fill="#0f766e" fill-opacity=".22" stroke="#2dd4bf" stroke-opacity=".6"/>
+    <text x="80" y="205" text-anchor="middle" fill="#ccfbf1">PYTHON</text>
+    <rect x="127" y="188" width="74" height="25" rx="12" fill="#0f766e" fill-opacity=".22" stroke="#2dd4bf" stroke-opacity=".6"/>
+    <text x="164" y="205" text-anchor="middle" fill="#ccfbf1">PANDAS</text>
+    <rect x="210" y="188" width="112" height="25" rx="12" fill="#0f766e" fill-opacity=".22" stroke="#2dd4bf" stroke-opacity=".6"/>
+    <text x="266" y="205" text-anchor="middle" fill="#ccfbf1">SCIKIT-LEARN</text>
+  </g>
+  <text x="42" y="239" font-size="11" fill="#64748b">github.com/Sandipghadge123/Machine-Learning</text>
+  <text x="958" y="239" text-anchor="end" font-size="12" font-weight="700" letter-spacing="2" fill="#fbbf24">EXPLORE REPO ↗</text>
+</g>
+<g transform="translate(710 0)">
+  <path d="M0 205 170 110 340 205 170 250z" fill="#071326" stroke="#38bdf8" stroke-opacity=".35"/>
+  <path d="M42 193 170 122M85 217l128-72M128 239l128-72M212 135l128 70M170 158l128 70M128 181l128 70" stroke="#38bdf8" stroke-opacity=".16"/>
+  <path d="M43 184 170 213 297 184M85 160 212 190 255 180" fill="none" stroke="#38bdf8" stroke-opacity=".16"/>
+  <g>
+    <path d="M102 199v-42l26-15v42z" fill="#155e75"/>
+    <path d="m128 142 22 12v42l-22-12z" fill="url(#barSide)"/>
+    <path d="m102 157 26-15 22 12-26 15z" fill="url(#barTop)" stroke="#a5f3fc" stroke-opacity=".65"/>
+    <path d="M163 192v-76l26-15v76z" fill="#155e75"/>
+    <path d="m189 101 22 12v76l-22-12z" fill="url(#barSide)"/>
+    <path d="m163 116 26-15 22 12-26 15z" fill="url(#barTop)" stroke="#a5f3fc" stroke-opacity=".65"/>
+    <path d="M224 185v-105l26-15v105z" fill="#155e75"/>
+    <path d="m250 65 22 12v105l-22-12z" fill="url(#barSide)"/>
+    <path d="m224 80 26-15 22 12-26 15z" fill="url(#barTop)" stroke="#a5f3fc" stroke-opacity=".65"/>
+    <path d="M285 178v-58l26-15v58z" fill="#155e75"/>
+    <path d="m311 105 22 12v58l-22-12z" fill="url(#barSide)"/>
+    <path d="m285 120 26-15 22 12-26 15z" fill="url(#barTop)" stroke="#a5f3fc" stroke-opacity=".65"/>
+  </g>
+  <polyline points="112,145 173,103 234,61 295,96" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="240" stroke-dashoffset="240" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" values="240;0;0;240" keyTimes="0;.35;.8;1" dur="6s" repeatCount="indefinite"/>
+  </polyline>
+  <circle cx="234" cy="61" r="5" fill="#fbbf24" filter="url(#glow)">
+    <animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <ellipse cx="194" cy="224" rx="112" ry="16" fill="none" stroke="#2dd4bf" stroke-opacity=".45">
+    <animate attributeName="opacity" values=".25;.8;.25" dur="3s" repeatCount="indefinite"/>
+  </ellipse>
+</g>
+</svg>

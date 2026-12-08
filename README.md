@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./assets/header.svg" alt="Sandip Ghadge - AI & Data Science" width="100%"/>
+<img src="./assets/hero-3d.svg" alt="Sandip Ghadge - AI & Data Science" width="100%"/>
 
 <br/>
 
@@ -132,7 +132,7 @@ flowchart LR
 <div align="center">
 
 <a href="https://github.com/Sandipghadge123/Machine-Learning">
-<img src="./assets/project-ml.svg" alt="Machine Learning Projects" width="100%"/>
+<img src="./assets/project-ml-3d.svg" alt="Machine Learning Projects" width="100%"/>
 </a>
 
 <br/>
