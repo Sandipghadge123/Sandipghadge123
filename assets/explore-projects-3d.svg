@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 76" width="640" height="76" role="img" aria-labelledby="title desc">
+<title id="title">Explore Machine Learning Projects</title>
+<desc id="desc">Animated 3D-style button linking to the Machine Learning repository.</desc>
+<defs>
+  <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6d28d9"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#67e8f9"/><stop offset=".55" stop-color="#a78bfa"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+  <filter id="glow" x="-30%" y="-70%" width="160%" height="240%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<ellipse cx="320" cy="68" rx="245" ry="5" fill="#020617" opacity=".65"/>
+<g>
+  <animateTransform attributeName="transform" type="translate" values="0 1;0 -3;0 1" dur="3s" repeatCount="indefinite"/>
+  <rect x="38" y="8" width="564" height="54" rx="18" fill="#071326" stroke="url(#edge)" stroke-width="2" filter="url(#glow)"/>
+  <rect x="44" y="13" width="552" height="44" rx="14" fill="url(#face)"/>
+  <path d="M56 19h528" stroke="#fff" stroke-opacity=".15"/>
+  <circle cx="76" cy="35" r="13" fill="#0b1830" stroke="#c4b5fd" stroke-opacity=".7"/>
+  <path d="M72 29h8v8h-8zm-3 10h14" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="320" y="41" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="1.5" fill="#fff">EXPLORE MACHINE LEARNING PROJECTS</text>
+  <path d="M530 35h24m-8-8 8 8-8 8" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+  <path d="M46 59h548" stroke="url(#edge)" stroke-width="2" stroke-dasharray="80 500">
+    <animate attributeName="stroke-dashoffset" values="588;0" dur="4s" repeatCount="indefinite"/>
+  </path>
+</g>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" role="img" aria-labelledby="title desc">
+<title id="title">Animated 3D machine learning roadmap</title>
+<desc id="desc">Python and data analysis completed, machine learning in progress, and deep learning and generative AI next.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06101f"/><stop offset=".52" stop-color="#0a1f3a"/><stop offset="1" stop-color="#07111f"/></linearGradient>
+  <linearGradient id="done" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
+  <linearGradient id="now" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+  <linearGradient id="next" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#334155"/><stop offset="1" stop-color="#172033"/></linearGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1" y="1" width="998" height="328" rx="20" fill="url(#bg)" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="2"/>
+<text x="34" y="36" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="3" fill="#67e8f9">LEARNING PATH · DATA → INTELLIGENCE</text>
+<g fill="none" stroke="#38bdf8" stroke-opacity=".16" stroke-width="1">
+  <path d="M20 212 500 85 980 212M20 234 500 107 980 234M20 256 500 129 980 256"/>
+  <path d="M115 188v76m190-126v126m195-178v178m195-126v126m190-76v76"/>
+</g>
+<path d="M168 167 250 145M368 145 450 167M568 167 650 145M768 145 850 167" fill="none" stroke="#2dd4bf" stroke-width="3" stroke-dasharray="8 8" opacity=".8">
+  <animate attributeName="stroke-dashoffset" values="32;0" dur="2.5s" repeatCount="indefinite"/>
+</path>
+
+<g transform="translate(130 169)">
+  <ellipse cy="42" rx="78" ry="13" fill="#020617" opacity=".6"/>
+  <path d="M-70 0 0-35 70 0 0 35z" fill="url(#done)" stroke="#99f6e4" stroke-opacity=".8"/>
+  <path d="M-70 0 0 35v15l-70-35z" fill="#0e7490"/>
+  <path d="M0 35 70 0v15L0 50z" fill="#155e75"/>
+  <circle cy="-44" r="12" fill="#0f766e" stroke="#99f6e4" stroke-width="2" filter="url(#glow)"/>
+  <path d="m-5-44 4 4 7-8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text y="85" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#e2e8f0">Python</text>
+  <text y="104" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1" fill="#5eead4">COMPLETED</text>
+</g>
+<g transform="translate(330 147)">
+  <ellipse cy="42" rx="78" ry="13" fill="#020617" opacity=".6"/>
+  <path d="M-70 0 0-35 70 0 0 35z" fill="url(#done)" stroke="#99f6e4" stroke-opacity=".8"/>
+  <path d="M-70 0 0 35v15l-70-35z" fill="#0e7490"/>
+  <path d="M0 35 70 0v15L0 50z" fill="#155e75"/>
+  <circle cy="-44" r="12" fill="#0f766e" stroke="#99f6e4" stroke-width="2" filter="url(#glow)"/>
+  <path d="m-5-44 4 4 7-8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text y="85" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" fill="#e2e8f0">Data Analysis</text>
+  <text y="104" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1" fill="#5eead4">COMPLETED</text>
+</g>
+<g transform="translate(530 169)">
+  <animateTransform attributeName="transform" type="translate" values="530 169;530 164;530 169" dur="3s" repeatCount="indefinite"/>
+  <ellipse cy="42" rx="82" ry="14" fill="#020617" opacity=".65"/>
+  <path d="M-74 0 0-37 74 0 0 37z" fill="url(#now)" stroke="#ddd6fe" stroke-width="2" filter="url(#glow)"/>
+  <path d="M-74 0 0 37v17l-74-37z" fill="#5b21b6"/>
+  <path d="M0 37 74 0v17L0 54z" fill="#4c1d95"/>
+  <circle cy="-46" r="14" fill="#6d28d9" stroke="#ddd6fe" stroke-width="2" filter="url(#glow)"><animate attributeName="r" values="12;15;12" dur="2s" repeatCount="indefinite"/></circle>
+  <circle cy="-46" r="4" fill="#fff"/>
+  <text y="88" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#f5f3ff">Machine Learning</text>
+  <text y="107" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#c4b5fd">LEARNING NOW</text>
+</g>
+<g transform="translate(730 147)">
+  <ellipse cy="42" rx="78" ry="13" fill="#020617" opacity=".6"/>
+  <path d="M-70 0 0-35 70 0 0 35z" fill="url(#next)" stroke="#94a3b8" stroke-opacity=".65" stroke-dasharray="5 4"/>
+  <path d="M-70 0 0 35v15l-70-35z" fill="#1e293b"/>
+  <path d="M0 35 70 0v15L0 50z" fill="#172033"/>
+  <circle cy="-44" r="12" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M-5-44h10" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+  <text y="85" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#e2e8f0">Deep Learning</text>
+  <text y="104" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1" fill="#94a3b8">UP NEXT</text>
+</g>
+<g transform="translate(930 169)">
+  <ellipse cy="42" rx="68" ry="13" fill="#020617" opacity=".6"/>
+  <path d="M-62 0 0-35 62 0 0 35z" fill="url(#next)" stroke="#94a3b8" stroke-opacity=".65" stroke-dasharray="5 4"/>
+  <path d="M-62 0 0 35v15l-62-35z" fill="#1e293b"/>
+  <path d="M0 35 62 0v15L0 50z" fill="#172033"/>
+  <circle cy="-44" r="12" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M-5-44h10" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+  <text y="85" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" fill="#e2e8f0">Generative AI</text>
+  <text y="104" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1" fill="#94a3b8">UP NEXT</text>
+</g>
+</svg>
